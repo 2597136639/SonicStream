@@ -1,0 +1,6 @@
+# 大文件改由 GitHub Releases 分发
+SonicStream_v3.2.zip
+*.zip
+
+# 本地工具产物
+release/
