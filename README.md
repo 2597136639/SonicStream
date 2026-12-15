@@ -24,10 +24,20 @@ Windows 端抓取系统正在播放的声音(WASAPI loopback),经 UDP 推送到 
 
 ## 下载
 
+### 方式一:整包(最稳,推荐)
+仓库根目录的 **`SonicStream_v3.2.zip`**(30 MB)——含 Android 客户端 + Windows 服务端 + 使用说明,解压即用。
+- 在本页上方文件列表点该 zip 下载,或用 **Code → Download ZIP**(走 codeload,连通性最稳)
+- 适合:同校园网等对 GitHub 附件直链(`objects.githubusercontent.com`)受限的环境
+
+### 方式二:单文件(体积更小)
+从 [Releases v3.2](../../releases/tag/v3.2) 按需下其中一个:
+
 | 文件 | 说明 | SHA256 |
 |---|---|---|
-| `SonicStream.apk` | Android 客户端 | `e8485465ef86dee8c6b6cb18219641828b76236ff06b382b2faa1eeec57b0103` |
+| `SonicStream.apk` | Android 客户端(6 MB) | `e8485465ef86dee8c6b6cb18219641828b76236ff06b382b2faa1eeec57b0103` |
 | `SonicStream-Server-win64.zip` | Windows 服务端(Win10/11 x64,含原生依赖,**请勿删除 node_modules**) | `68d549af69e4b8d55e6516b42e5d1b67e4c2d3885895475a4ed24bcc600aa115` |
+
+> 方式二走 GitHub 附件服务器,部分内网/校园网无法访问;下载失败请改用方式一。
 
 下载后可用 `certutil -hashfile 文件名 SHA256` 校验,防止文件损坏或被替换。
 

@@ -1,6 +1,7 @@
-# 大文件改由 GitHub Releases 分发
-SonicStream_v3.2.zip
-*.zip
-
 # 本地工具产物
 release/
+*.bak
+
+# 注意:SonicStream_v3.2.zip 作为分发保底特意保留在仓库内
+# (Release 附件下载直链走 objects.githubusercontent.com,部分校园网被封锁;
+#  仓库文件可经 git clone / codeload 下载,通路更稳)
